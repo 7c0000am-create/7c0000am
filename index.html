@@ -404,8 +404,10 @@ $('#kt').onclick=()=>{
     const items=D.P.map(r=>({item:r.nm,itemOp:(r.id==='h'&&r.path==='c'?'누계 ':'현재 ')+won(kdPv(r))+'원\n'+(r.need?won(r.need)+'원 남음':kdTop(r))}));
     const ic={profileText:cut(D.n,8)+'님, 안녕하세요',items:items};
     if (D.O.length){ ic.sum='달성시 합계'; ic.sumOp=man(D.nx)+'원'; } else { ic.sum='확보 합계'; ic.sumOp=kdWon(D.cur); }
-    const low=D.O.slice().sort((a,b)=>a.need-b.need)[0];
-    const desc=(D.mg?'현대해상 '+D.mg+'입니다. ':'')+(low?low.nm+' '+won(low.need)+'원만 더하시면 시상금 '+kdWon(low.nx)+'입니다.':'시상 구간을 모두 달성하셨습니다.');
+    /* 남은 실적이 가장 적은 시상. 같은 금액이 남은 시상이 여럿이면 함께 적는다 */
+    const mn=Math.min(...D.O.map(r=>r.need)), low=D.O.filter(r=>r.need===mn), one=low.every(r=>r.nx===low[0].nx);
+    const desc=(D.mg?'현대해상 '+D.mg+'입니다. ':'')+(!low.length?'시상 구간을 모두 달성하셨습니다.':low.map(r=>r.nm).join('·')+' '+won(mn)+'원만 더하시면 '+
+      (low.length===1?'시상금 '+kdWon(low[0].nx):one?'시상금이 각 '+kdWon(low[0].nx):'시상금이 '+low.map(r=>r.nm+' '+kdWon(r.nx)).join('·'))+'입니다.');
     Kakao.Share.sendDefault({objectType:'feed',content:{title:(D.wk?D.wk+' ':'')+'시상 진도 안내'+(D.day?' ('+D.day+' 마감)':''),description:desc,imageUrl:img,imageWidth:PADW,imageHeight:KD_TH,link:L},itemContent:ic,buttons:[{title:'카드 크게 보기',link:L}]});
     say('카카오톡에서 받는 분을 고르고 [확인]을 누르면 보내집니다.'); $('#tip').hidden=false;
   } catch(e){ say('카카오톡을 열지 못했습니다. ('+String((e&&e.message)||e).slice(0,90)+')',true); }
