@@ -9,30 +9,34 @@ html,body{background:#F3F5F9}
 [hidden]{display:none!important}
 body{font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;color:#191F2B;word-break:keep-all;-webkit-text-size-adjust:100%}
 main{max-width:520px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top)) 16px calc(28px + env(safe-area-inset-bottom))}
-h1{font-size:22px;font-weight:800;color:#24315E;letter-spacing:-.02em}
-#sub{margin-top:6px;font-size:16px;line-height:1.5;color:#4A5165}
+h1{font-size:24px;font-weight:800;color:#24315E;letter-spacing:-.02em}
+#sub{margin-top:4px;font-size:16px;line-height:1.5;color:#4A5165}
 #test{margin-top:12px;padding:12px 14px;border-radius:12px;background:#FFF4E0;font-size:15px;line-height:1.5;color:#7A4300}
 #pic{margin:16px auto 0;width:min(100%,300px)}
 #pic img{display:block;width:100%;border-radius:12px;box-shadow:0 0 0 1px #D5DBE5,0 8px 22px rgba(30,40,80,.14)}
 body.view main{max-width:760px}body.view #pic{width:100%}
 .b{display:flex;flex-direction:column;gap:3px;padding:10px 12px;align-items:center;justify-content:center;width:100%;min-height:72px;margin-top:12px;border:0;border-radius:12px;font-family:inherit;font-size:18px;font-weight:700;cursor:pointer}
 .b:focus-visible{outline:3px solid #2F6FED;outline-offset:2px}
-.b[disabled]{opacity:.55}.b b{font-size:19px;font-weight:800}.b small{font-size:14px;font-weight:500}
+.b[disabled]{opacity:.55}.b b{font-size:19px;font-weight:800}.b small{font-size:14px;font-weight:500}#kt{min-height:78px}#kt b{font-size:21px}
 #kt{background:#FEE500;color:#191919}
-#talk{margin-top:16px}
-#talk label{display:block;font-size:14px;font-weight:700;color:#4A5165}
+#g2 label{display:block;margin-top:16px;font-size:15px;font-weight:800;color:#24315E}
 #msg{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #AEB7C8;border-radius:12px;background:#FAFBFD;font:inherit;font-size:16px;line-height:1.55;color:#191F2B;resize:none;overflow:hidden}
 #msg:focus-visible{outline:3px solid #2F6FED;outline-offset:1px}
 #tx{background:#24315E;color:#fff}
 #ph{background:#fff;color:#24315E;box-shadow:inset 0 0 0 1.5px #24315E}
-.hd{display:flex;align-items:center;justify-content:space-between;margin-top:14px;min-height:44px}
-.ex{min-height:44px;padding:0 4px 0 12px;border:0;background:none;font:inherit;font-size:16px;font-weight:700;color:#2454C6;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.opt{margin-top:14px;padding:16px;border-radius:12px;background:#fff;box-shadow:0 0 0 1px #D5DBE5}
+.hd{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;min-height:42px}
+.hd h2{display:flex;align-items:center;gap:8px;font-size:21px;line-height:1.3;font-weight:800;color:#24315E;letter-spacing:-.02em}
+.hd h2 i{flex:none;display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#24315E;color:#fff;font-style:normal;font-size:16px;font-weight:800;letter-spacing:0}
+.ex{display:inline-flex;align-items:center;gap:5px;min-height:42px;padding:0 12px 0 10px;border:1.5px solid #2454C6;border-radius:8px;background:#EAF0FF;font:inherit;font-size:15px;font-weight:800;color:#2454C6;white-space:nowrap;cursor:pointer}
+.ex svg{flex:none;width:18px;height:18px}
+@media (max-width:345px){.hd h2{font-size:19px;gap:7px}.hd h2 i{width:26px;height:26px;font-size:14px}.ex{padding:0 9px 0 8px;font-size:14px}}
 #ov{position:fixed;inset:0;z-index:9;display:flex;align-items:center;justify-content:center;padding:calc(14px + env(safe-area-inset-top)) 14px calc(14px + env(safe-area-inset-bottom));background:rgba(20,28,48,.55)}
 #dlg{display:flex;flex-direction:column;width:100%;max-width:420px;max-height:100%;border-radius:12px;background:#fff;overflow:hidden;outline:0}
 .xh{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 10px 12px 16px}
 .xh h2{font-size:18px;font-weight:800;color:#24315E}.xh p{margin-top:2px;font-size:14px;color:#4A5165}
 #xc{flex:none;min-width:60px;min-height:44px;border:0;border-radius:12px;background:#EEF1F7;font:inherit;font-size:16px;font-weight:700;color:#24315E;cursor:pointer}
-.ex:focus-visible,#xc:focus-visible{outline:3px solid #2F6FED;outline-offset:1px;border-radius:12px}
+.ex:focus-visible{outline:3px solid #2F6FED;outline-offset:2px}#xc:focus-visible{outline:3px solid #2F6FED;outline-offset:1px;border-radius:12px}
 #xb{overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:16px 12px 18px;background:#DCE3EC;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
 #xb>*{flex:none}
 .fc{width:min(100%,290px);border-radius:12px;background:#fff;overflow:hidden;font-size:14px;line-height:1.35}
@@ -40,26 +44,26 @@ body.view main{max-width:760px}body.view #pic{width:100%}
 .fb dl{padding:9px 0;border-bottom:1px solid #E6E8EC}.fb dl div{display:flex;justify-content:space-between;gap:10px;padding:3px 0}.fb dt{color:#6A7180}.fb dd{margin:0;text-align:right;white-space:pre-line}.fb .s dd{font-size:17px;font-weight:800}
 .fb .t{margin-top:10px;font-size:15px}.fb .c{margin-top:4px;color:#6A7180}.fb .k{margin-top:12px;padding:10px;border-radius:8px;background:#EFEFEF;text-align:center}
 .ph{display:block;width:200px;border-radius:12px}.bb{max-width:86%;padding:10px 12px;border-radius:12px;background:#FFF0A6;font-size:15px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
-section h2{font-size:17px;font-weight:800;color:#24315E}
-section .d{margin-top:3px;font-size:14px;line-height:1.5;color:#4A5165}
-#g1 .b,#g2 .b{margin-top:8px}
-.two{display:flex;gap:10px}.two .b{flex:1;min-width:0;min-height:60px}.two .b b{font-size:17px}
-#st{margin-top:12px;font-size:15px;line-height:1.55;color:#4A5165;}#st:empty{display:none}
-#st.bad{color:#B3261E}
+.opt .d{margin-top:8px;font-size:15px;line-height:1.55;color:#4A5165}
+.opt .b{margin-top:12px}
+.two{display:flex;gap:10px}.two .b{flex:1;min-width:0;min-height:60px}.two .b b{font-size:18px}
+#st,.st{margin-top:12px;font-size:15px;line-height:1.55;color:#4A5165}#st:empty,.st:empty{display:none}
+#st.bad,.st.bad{color:#B3261E}
 #tip{margin-top:10px;font-size:14px;line-height:1.55;color:#5E6678}
 </style></head><body>
 <main>
 <h1 id="ttl">카톡 보내기</h1><p id="sub"></p>
 <p id="test" hidden>시험용 화면입니다. 카드의 이름과 금액은 모두 예시 값입니다.</p>
-<section id="g1"><div class="hd"><h2>함께 보내기</h2><button class="ex" data-x="1" type="button" aria-label="함께 보내기 예시 보기" hidden>예시 보기</button></div>
-<button class="b" id="kt" type="button" disabled><b>카드를 준비하는 중</b><small>카드 사진과 남은 실적이 한 번에 보내집니다</small></button></section>
-<section id="g2" hidden><div class="hd"><h2>따로 보내기</h2><button class="ex" data-x="2" type="button" aria-label="따로 보내기 예시 보기" hidden>예시 보기</button></div><p class="d">직접 입력한 대화처럼 보내집니다</p>
-<div class="two"><button class="b" id="ph" type="button" hidden><b>사진만 보내기</b></button><button class="b" id="tx" type="button"><b>문구 보내기</b></button></div></section>
 <p id="st" role="status" aria-live="polite"></p>
-<section id="talk" hidden>
-<label for="msg">보낼 문구 (고쳐서 보낼 수 있습니다)</label>
-<textarea id="msg" rows="9" spellcheck="false"></textarea>
-</section>
+<section class="opt" id="g1"><div class="hd"><h2><i>1</i>함께 보내기</h2><button class="ex" data-x="1" type="button" aria-label="함께 보내기 예시 보기" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg>예시 보기</button></div>
+<button class="b" id="kt" type="button" disabled><b>카드를 준비하는 중</b><small>사진과 문구를 카드 안에 한 번에 보냅니다</small></button>
+<p class="st" id="st1" role="status" aria-live="polite"></p></section>
+<section class="opt" id="g2" hidden><div class="hd"><h2><i>2</i>따로 보내기</h2><button class="ex" data-x="2" type="button" aria-label="따로 보내기 예시 보기" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg>예시 보기</button></div>
+<p class="d">직접 입력한 대화처럼 보내집니다. 사진과 채팅을 따로 보내야 합니다.</p>
+<div class="two"><button class="b" id="ph" type="button" hidden><b>사진 보내기</b></button><button class="b" id="tx" type="button"><b>문구 보내기</b></button></div>
+<p class="st" id="st2" role="status" aria-live="polite"></p>
+<label for="msg">보낼 문구 (수정 가능)</label>
+<textarea id="msg" rows="9" spellcheck="false"></textarea></section>
 <div id="pic"></div>
 <p id="tip" hidden>보낸 뒤에는 이 화면을 닫고 영업노트로 돌아가시면 됩니다.</p>
 </main>
@@ -374,7 +378,7 @@ function kdFont(k){
 const kdFonts = z => Promise.all([kdFont(0), kdLogo()].concat(z === 9 ? [kdFont(1)] : []));
 const b64d=s=>{ s=s.replace(/-/g,'+').replace(/_/g,'/'); return new TextDecoder().decode(Uint8Array.from(atob(s),c=>c.charCodeAt(0))); };
 const b64e=s=>btoa(String.fromCharCode(...new TextEncoder().encode(s))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
-const sayTo=q=>(t,bad)=>{ $(q).textContent=t||''; $(q).className=bad?'bad':''; }, say=sayTo('#st');
+const sayTo=(q,c)=>(t,bad)=>{ $(q).textContent=t||''; $(q).className=(c+(bad?' bad':'')).trim(); }, say=sayTo('#st',''), say1=sayTo('#st1','st'), say2=sayTo('#st2','st');
 
 /* 받은 분이 카드를 눌렀을 때: 카카오 서버에 올라간 카드 그림만 크게 */
 const vi=new URLSearchParams(location.search).get('i');
@@ -400,12 +404,12 @@ $('#sub').textContent=D.n+' 설계사님'+(D.wk?' · '+D.wk:'');
 
 const itemNow=r=>(r.id==='h'&&r.path==='c'?'누계 ':'현재 ')+won(kdPv(r))+'원';
 /* 일반 대화로 보낼 글 */
-$('#msg').value=[D.n+'님, 안녕하세요.'+(D.mg?'\n현대해상 '+D.mg+'입니다.':''),'',(D.wk?D.wk+' ':'')+'시상 진도 안내'+(D.day?' ('+D.day+' 마감)':'')+'입니다.',
+$('#msg').value=[D.n+'님, 안녕하세요.'+(D.mg?'\n현대해상 '+D.mg+' 매니저입니다.':''),'',(D.wk?D.wk+' ':'')+'시상 진도 안내'+(D.day?' ('+D.day+' 마감)':'')+'입니다.',
   ...D.P.map(r=>'- '+r.nm+' : '+itemNow(r)+', '+(r.need?won(r.need)+'원 남음':kdTop(r))),'',
   D.O.length?'모두 달성하시면 시상금 합계는 '+man(D.nx)+'원입니다.':'시상 구간을 모두 달성하셨습니다. 확보하신 시상금은 '+kdWon(D.cur)+'입니다.'].join('\n');
-$('#talk').hidden=$('#g2').hidden=false;
+$('#g2').hidden=false;
 const fit=()=>{ const m=$('#msg'); m.style.height='auto'; m.style.height=(m.scrollHeight+4)+'px'; }; fit(); $('#msg').oninput=fit; addEventListener('resize',fit);
-const canTx=!!navigator.share; if (!canTx){ $('#tx b').textContent='문구 복사하기'; $('#g2 .d').textContent='복사한 뒤 대화방에 붙여넣습니다'; }
+const canTx=!!navigator.share; if (!canTx){ $('#tx b').textContent='문구 복사하기'; $('#g2 .d').textContent='문구를 복사한 뒤 대화방에 붙여넣습니다.'; }
 let file=null, img='', busy=false;
 const PADW=1160;      /* 카카오톡 말풍선은 세로 3:4보다 긴 사진을 자르므로 양옆에 흰 여백을 둔다 */
 async function draw(){
@@ -423,18 +427,18 @@ const sdk=()=>window.Kakao?Promise.resolve():new Promise((r,j)=>{ const s=docume
 const lim=(p,ms,n)=>Promise.race([p,new Promise((_,j)=>setTimeout(()=>j(new Error(n)),ms))]);
 let up=null;
 async function prep(){
-  if (busy) return; busy=true; let at='그림'; const b=$('#kt'), bt=b.querySelector('b'); b.disabled=true; bt.textContent='카드를 준비하는 중'; say('');
+  if (busy) return; busy=true; let at='그림'; const b=$('#kt'), bt=b.querySelector('b'); b.disabled=true; bt.textContent='카드를 준비하는 중'; say1('');
   try {
     if (!up) up=await draw();
-    if (navigator.canShare && navigator.canShare({files:[file]})) $('#ph').hidden=false;
+    if (navigator.canShare && navigator.canShare({files:[file]})) $('#ph').hidden=false; else if (canTx) $('#g2 .d').textContent='직접 입력한 대화처럼 보내집니다. 이 화면에서는 문구만 보낼 수 있습니다.';
     at='연결'; await lim(sdk(),15000,'시간 초과');
     if (!Kakao.isInitialized()) Kakao.init(JSKEY);
     at='올리기'; const r=await lim(Kakao.Share.uploadImage({file:[up]}),30000,'시간 초과');
     img=String(r.infos.original.url).replace(/^http:/,'https:');
-    bt.textContent='시상진도카드 + 문구 보내기'; b.disabled=false;
+    bt.textContent='사진 + 문구'; b.disabled=false;
   } catch(e){
     img=''; bt.textContent='다시 시도'; b.disabled=false;
-    say('카카오톡 연결을 준비하지 못했습니다. [다시 시도]를 눌러 주십시오.'+($('#ph').hidden?'':' [문구 보내기]와 [사진만 보내기]는 바로 쓸 수 있습니다.')+' (단계: '+at+' · '+String((e&&(e.msg||e.message||e.error_description))||e).slice(0,90)+')',true);
+    say1('카카오톡 연결을 준비하지 못했습니다. [다시 시도]를 눌러 주십시오. ② 따로 보내기는 바로 쓸 수 있습니다. (단계: '+at+' · '+String((e&&(e.msg||e.message||e.error_description))||e).slice(0,90)+')',true);
   }
   busy=false;
 }
@@ -444,7 +448,7 @@ const feed=()=>{
     const ic={profileText:cut(D.n,8)+'님, 안녕하세요',items:items};
     if (D.O.length){ ic.sum='달성시 합계'; ic.sumOp=man(D.nx)+'원'; } else { ic.sum='확보 합계'; ic.sumOp=kdWon(D.cur); }
     /* 시상마다 남은 실적을 적는다(카드 순서대로). 더 오를 구간이 없는 시상은 뺀다 */
-    const desc=(D.mg?'현대해상 '+D.mg+'입니다. ':'')+(D.O.length?D.O.map(r=>r.nm+' '+won(r.need)+'원').join(', ')+' 남았습니다.':'시상 구간을 모두 달성하셨습니다.');
+    const desc=(D.mg?'현대해상 '+D.mg+' 매니저입니다. ':'')+(D.O.length?D.O.map(r=>r.nm+' '+won(r.need)+'원').join(', ')+' 남았습니다.':'시상 구간을 모두 달성하셨습니다.');
     return {ic,desc,title:(D.wk?D.wk+' ':'')+'시상 진도 안내'+(D.day?' ('+D.day+' 마감)':'')};
 };
 $('#kt').onclick=()=>{
@@ -453,22 +457,22 @@ $('#kt').onclick=()=>{
   try {
     const {ic,title,desc}=feed();
     Kakao.Share.sendDefault({objectType:'feed',content:{title:title,description:desc,imageUrl:img,imageWidth:PADW,imageHeight:KD_TH,link:L},itemContent:ic,buttons:[{title:'카드 크게 보기',link:L}]});
-    say('카카오톡에서 받는 분을 고르고 [확인]을 누르면 보내집니다.'); $('#tip').hidden=false;
-  } catch(e){ say('카카오톡을 열지 못했습니다. ('+String((e&&e.message)||e).slice(0,90)+')',true); }
+    say1('카카오톡에서 받는 분을 고르고 [확인]을 누르면 보내집니다.'); $('#tip').hidden=false;
+  } catch(e){ say1('카카오톡을 열지 못했습니다. ('+String((e&&e.message)||e).slice(0,90)+')',true); }
 };
 async function copy(t){
   try { await navigator.clipboard.writeText(t); return true; } catch(e){ /* 아래 방법으로 */ }
   const m=$('#msg'); m.focus(); m.select(); m.setSelectionRange(0,t.length); let k=false; try { k=document.execCommand('copy'); } catch(e){ k=false; } m.blur(); return k;
 }
-const copied=async t=>{ if (await copy(t)) say('문구를 복사했습니다. 카카오톡 대화방에 붙여넣어 주십시오.'); else say('문구를 복사하지 못했습니다. 아래 문구를 길게 눌러 복사해 주십시오.',true); };
+const copied=async t=>{ if (await copy(t)) say2('문구를 복사했습니다. 카카오톡 대화방에 붙여넣어 주십시오.'); else say2('문구를 복사하지 못했습니다. 아래 문구를 길게 눌러 복사해 주십시오.',true); };
 let sh=false;
-const share=async(o,done,fail)=>{ if (sh) return; sh=true; try { await navigator.share(o); say(done); $('#tip').hidden=false; } catch(e){ if (!e || e.name!=='AbortError') await fail(e||{}); } sh=false; };
+const share=async(o,done,fail)=>{ if (sh) return; sh=true; try { await navigator.share(o); say2(done); $('#tip').hidden=false; } catch(e){ if (!e || e.name!=='AbortError') await fail(e||{}); } sh=false; };
 $('#tx').onclick=()=>{
-  const t=$('#msg').value.trim(); if (!t){ say('보낼 문구를 입력해 주십시오.',true); return; }
+  const t=$('#msg').value.trim(); if (!t){ say2('보낼 문구를 입력해 주십시오.',true); return; }
   if (!canTx){ copied(t); return; }
   share({text:t},'카카오톡에서 대화방을 골랐다면 문구가 보내졌습니다.',()=>copied(t));
 };
-$('#ph').onclick=()=>share({files:[file]},'카카오톡에서 대화방을 골랐다면 사진이 보내졌습니다.',e=>say('사진 공유 화면을 열지 못했습니다. ('+(e.name||'')+')',true));
+$('#ph').onclick=()=>share({files:[file]},'카카오톡에서 대화방을 골랐다면 사진이 보내졌습니다.',e=>say2('사진 공유 화면을 열지 못했습니다. ('+(e.name||'')+')',true));
 /* 예시 보기: 지금 보낼 내용(카드 · 고친 문구)을 받는 분 화면 모양으로 */
 const el=(t,c,x)=>{ const e=document.createElement(t); if (c) e.className=c; if (x!=null) e.textContent=x; return e; };
 const pic=c=>{ const m=new Image(); m.alt='시상진도카드'; m.src=$('#pic img').src; if (c) m.className=c; return m; };
